@@ -1,0 +1,7 @@
+/*@import './base.css';*/
+
+/* Quitamos el margen por defecto del body */
+* {
+  margin: 0;
+  padding: 0;
+}

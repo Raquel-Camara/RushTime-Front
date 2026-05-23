@@ -1,0 +1,253 @@
+.buscar-page {
+  background: #111111;
+  min-height: 100vh;
+  color: #ffffff;
+  padding: 2rem 0;
+}
+
+.buscar-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.buscar-header {
+  margin-bottom: 2rem;
+}
+
+.buscar-header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.3rem;
+}
+
+.buscar-header h1 i {
+  color: #40C4FF;
+}
+
+.buscar-subtitulo {
+  font-size: 0.875rem;
+  color: #555;
+}
+
+/*buscador - igual que en home*/
+.buscar-input-wrapper {
+  margin-bottom: 2rem;
+}
+
+.buscar-input-group {
+  display: flex;
+}
+
+.buscar-icono {
+  display: none;
+}
+
+.buscar-input {
+  flex: 1;
+  padding: 0.8rem 1.1rem;
+  background: #1a1a1a;
+  border: 1px solid #252525;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.buscar-input::placeholder {
+  color: #3a3a3a;
+}
+
+.buscar-btn {
+  padding: 0.8rem 1.4rem;
+  background: #40C4FF;
+  border: 1px solid #40C4FF;
+  border-radius: 0 8px 8px 0;
+  color: #111;
+  font-weight: 600;
+  font-size: 0.875rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background 0.2s;
+}
+
+.buscar-btn:hover {
+  background: #29b6f6;
+  border-color: #29b6f6;
+}
+
+.buscar-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(0,0,0,0.2);
+  border-top-color: #111;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/*error*/
+.buscar-error {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #E63946;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+/*sin resultados*/
+.sin-resultados {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 4rem 0;
+  color: #333;
+  text-align: center;
+}
+
+.sin-resultados i {
+  font-size: 2.5rem;
+  color: #222;
+}
+
+.sin-resultados p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.sin-resultados strong {
+  color: #555;
+}
+
+/*info resultados*/
+.resultados-info {
+  font-size: 0.8rem;
+  color: #444;
+  margin-bottom: 1.25rem;
+}
+
+.resultados-info strong {
+  color: #666;
+}
+
+/*grid de resultados*/
+.resultados-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 1.25rem;
+}
+
+.resultado-card {
+  cursor: pointer;
+  background: #161616;
+  border: 1px solid #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.resultado-card:hover {
+  transform: translateY(-3px);
+  border-color: #252525;
+}
+
+.resultado-img-wrapper {
+  position: relative;
+  aspect-ratio: 2/3;
+  overflow: hidden;
+}
+
+.resultado-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.resultado-card:hover .resultado-img-wrapper img {
+  transform: scale(1.03);
+}
+
+.sin-imagen {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a1a;
+  color: #2a2a2a;
+  font-size: 2rem;
+}
+
+.resultado-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.5rem 0.4rem 0.4rem;
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.resultado-tipo {
+  font-size: 0.65rem;
+  color: #888;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.resultado-rating {
+  font-size: 0.7rem;
+  color: #FFD700;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-weight: 500;
+}
+
+.resultado-rating i {
+  font-size: 0.6rem;
+}
+
+.resultado-info {
+  padding: 0.5rem 0.6rem 0.6rem;
+}
+
+.resultado-titulo {
+  font-size: 0.8rem;
+  color: #cccccc;
+  font-weight: 500;
+  margin: 0 0 0.15rem 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.resultado-anio {
+  font-size: 0.72rem;
+  color: #444;
+  margin: 0;
+}

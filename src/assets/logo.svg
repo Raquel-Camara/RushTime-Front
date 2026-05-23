@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_3" data-name="Capa 3" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420.77 303.68">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: url(#Degradado_sin_nombre_32);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_32" data-name="Degradado sin nombre 32" x1="0" y1="151.84" x2="420.77" y2="151.84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c293c2"/>
+      <stop offset="1" stop-color="#55bfee"/>
+    </linearGradient>
+  </defs>
+  <path class="cls-2" d="M291.93,0h-163.08C57.98,0,0,57.98,0,128.84v46c0,70.86,57.98,128.84,128.84,128.84h163.08c70.86,0,128.84-57.98,128.84-128.84v-46C420.77,57.98,362.79,0,291.93,0ZM390.84,164.81c0,62.46-51.1,113.55-113.55,113.55h-133.81c-62.46,0-113.55-51.1-113.55-113.55v-26.04c0-62.46,51.1-113.55,113.55-113.55h133.81c62.46,0,113.55,51.1,113.55,113.55v26.04Z"/>
+  <polygon class="cls-1" points="311.96 119.73 294.39 102.17 243.47 151.79 294.39 201.42 311.96 183.85 279.9 151.79 311.96 119.73"/>
+  <rect class="cls-1" x="108.81" y="101.23" width="25.24" height="101.12"/>
+</svg>

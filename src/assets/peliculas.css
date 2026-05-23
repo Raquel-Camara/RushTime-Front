@@ -1,0 +1,146 @@
+/*estilos compartidos para las vistas de películas y series*/
+.pagina {
+  background: #111111;
+  min-height: 100vh;
+  color: #ffffff;
+  padding: 2rem 0;
+}
+
+.contenido-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.pagina-header {
+  margin-bottom: 2rem;
+}
+
+.pagina-header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.pagina-header h1 i {
+  color: #40C4FF;
+}
+
+/*filtros*/
+.filtros-wrapper {
+  margin-bottom: 2rem;
+}
+
+.filtros {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+  background: #1a1a1a;
+  border: 1px solid #1e1e1e;
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.filtro-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.filtro-grupo label {
+  font-size: 0.75rem;
+  color: #666;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.filtro-grupo select {
+  background: #111111;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  color: #cccccc;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.875rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+  min-width: 150px;
+}
+
+.filtro-grupo select:focus {
+  border-color: #3a3a3a;
+}
+
+.btn-limpiar {
+  background: none;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  color: #666;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: color 0.2s, border-color 0.2s;
+  font-family: 'Inter', sans-serif;
+  margin-top: 1.1rem;
+}
+
+.btn-limpiar:hover {
+  color: #ffffff;
+  border-color: #444;
+}
+
+/*grid*/
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1.25rem;
+}
+
+/*paginación*/
+.paginacion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.btn-pagina {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  color: #888;
+  padding: 0.5rem 0.85rem;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.btn-pagina:hover:not(:disabled) {
+  color: #ffffff;
+  border-color: #444;
+}
+
+.btn-pagina:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pagina-info {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+.sin-resultados {
+  color: #555;
+  text-align: center;
+  padding: 3rem 0;
+}
